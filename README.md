@@ -1,2 +1,2 @@
 # My-Portfolio
-Built with react and Tailwind css
+Built with React and Tailwind CSS
